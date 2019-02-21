@@ -9,9 +9,9 @@ Copypedia
 /wiki/title/edit で編集<br>
 /wiki/title/new で新規作成<br>
 
-# wikiテーブル
+## wikiテーブル
 |物理名|意味名|型|presence|
-|---|---|---|presence|
+|---|---|---|---|
 |title|タイトル|string|o(unique)|
 |body|本文|text|o|
 
